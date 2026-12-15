@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15 08:38",
+  "actualizado": "2026-12-15 08:58",
   "sectores_usa": {
     "ETFs": [
       "SPY",
@@ -1372,7 +1372,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.08
+            "ret_1m": 0.09
           }
         ]
       },
@@ -2560,7 +2560,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 90.94,
-      "media_k_1w": 55.2,
+      "media_k_1w": 55.19,
       "konc_dir_1w": "up",
       "pct_semana": 1.22,
       "dist_wma10_1w": 12.18,
@@ -5137,7 +5137,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 28.91,
-      "media_k_1w": 45.97,
+      "media_k_1w": 45.96,
       "konc_dir_1w": "dn",
       "pct_semana": 0.75,
       "dist_wma10_1w": 0.0,
@@ -5548,7 +5548,7 @@
       "dist_sma200_1w": -21.74,
       "macd_h": -36.88,
       "marron": 23.01,
-      "media_k": 48.68,
+      "media_k": 48.7,
       "konc_dir": "dn",
       "dist_ema21": -4.11,
       "ema21_sube": false,
@@ -12034,7 +12034,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 23.16,
-      "media_k_1w": 62.77,
+      "media_k_1w": 62.76,
       "konc_dir_1w": "dn",
       "pct_semana": -3.77,
       "dist_wma10_1w": -7.09,
@@ -12691,8 +12691,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 5.34,
-      "media_k_1w": 39.82,
+      "marron_1w": 5.36,
+      "media_k_1w": 39.87,
       "konc_dir_1w": "dn",
       "pct_semana": -0.85,
       "dist_wma10_1w": -5.37,
@@ -14663,7 +14663,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.08
+            "ret_1m": 0.09
           }
         ]
       }
