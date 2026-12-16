@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16 02:00",
+  "actualizado": "2026-12-16 02:10",
   "sectores_usa": {
     "ETFs": [
       "SPY",
@@ -1368,7 +1368,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.09
+            "ret_1m": 0.08
           }
         ]
       },
@@ -5677,8 +5677,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 9.01,
-      "media_k_1w": 36.13,
+      "marron_1w": 9.0,
+      "media_k_1w": 36.1,
       "konc_dir_1w": "dn",
       "pct_semana": -2.42,
       "dist_wma10_1w": -7.01,
@@ -6117,7 +6117,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 100.14,
-      "media_k_1w": 56.27,
+      "media_k_1w": 56.31,
       "konc_dir_1w": "up",
       "pct_semana": -0.38,
       "dist_wma10_1w": 2.27,
@@ -7313,8 +7313,8 @@
     },
     "BKR": {
       "ticker": "BKR",
-      "pct_dia": -2.24,
-      "rsi_1d": 32.0,
+      "pct_dia": -3.82,
+      "rsi_1d": 34.6,
       "rsi_cruza_alza": false,
       "rsi_1h": 26.9,
       "rsi_1w": 34.1,
@@ -7330,102 +7330,27 @@
       "dist_ema30_1w": -18.78,
       "dist_ema50_1w": -18.95,
       "dist_sma200_1w": 6.23,
-      "macd_h": -19.39,
-      "marron": 14.33,
-      "media_k": 41.12,
+      "macd_h": -1.42,
+      "marron": 28.72,
+      "media_k": 43.8,
       "konc_dir": "dn",
-      "dist_ema21": -8.33,
+      "dist_ema21": -7.0,
       "ema21_sube": false,
-      "dist_sma30": -8.51,
-      "dist_ema150": -19.9,
-      "dist_ema200": -20.09,
+      "dist_sma30": -7.01,
+      "dist_ema150": -18.28,
+      "dist_ema200": -18.42,
       "wt_signal": null,
-      "hist_rsi": {
-        "nivel": 30,
-        "total_eventos": 70,
-        "resumen": [
-          {
-            "tramo": "1d",
-            "avg": -0.06,
-            "pos": 39,
-            "total": 70,
-            "prob": 55.7
-          },
-          {
-            "tramo": "2d",
-            "avg": -0.6,
-            "pos": 40,
-            "total": 70,
-            "prob": 57.1
-          },
-          {
-            "tramo": "5d",
-            "avg": -1.65,
-            "pos": 34,
-            "total": 70,
-            "prob": 48.6
-          },
-          {
-            "tramo": "1m",
-            "avg": -0.57,
-            "pos": 35,
-            "total": 70,
-            "prob": 50.0
-          }
-        ],
-        "ultimos": [
-          {
-            "dir": "↑",
-            "rsi": 33.6,
-            "ret_1d": 5.71,
-            "ret_2d": 5.01,
-            "ret_5d": 6.08,
-            "ret_1m": 13.22
-          },
-          {
-            "dir": "↓",
-            "rsi": 29.7,
-            "ret_1d": -0.11,
-            "ret_2d": -0.81,
-            "ret_5d": 1.85,
-            "ret_1m": -0.58
-          },
-          {
-            "dir": "↑",
-            "rsi": 30.2,
-            "ret_1d": 1.2,
-            "ret_2d": 2.23,
-            "ret_5d": 1.27,
-            "ret_1m": -1.54
-          },
-          {
-            "dir": "↓",
-            "rsi": 27.2,
-            "ret_1d": 3.61,
-            "ret_2d": 4.87,
-            "ret_5d": 6.26,
-            "ret_1m": 3.7
-          },
-          {
-            "dir": "↑",
-            "rsi": 33.1,
-            "ret_1d": 1.21,
-            "ret_2d": 0.27,
-            "ret_5d": 3.77,
-            "ret_1m": 1.09
-          }
-        ]
-      },
-      "rsi_pct_hist": 32.0,
-      "marron_pct_hist": 14.3,
+      "hist_rsi": null,
+      "rsi_pct_hist": 34.6,
+      "marron_pct_hist": 28.7,
       "rsi_alerta": null,
       "marron_alerta": null,
       "sector": "Energy"
     },
     "CVX": {
       "ticker": "CVX",
-      "pct_dia": -2.77,
-      "rsi_1d": 24.8,
+      "pct_dia": -0.8,
+      "rsi_1d": 29.0,
       "rsi_cruza_alza": false,
       "rsi_1h": 16.6,
       "rsi_1w": 44.3,
@@ -7441,47 +7366,47 @@
       "dist_ema30_1w": -4.57,
       "dist_ema50_1w": -0.02,
       "dist_sma200_1w": 25.45,
-      "macd_h": -45.85,
-      "marron": -3.13,
-      "media_k": 39.21,
+      "macd_h": -30.35,
+      "marron": 5.7,
+      "media_k": 43.44,
       "konc_dir": "dn",
-      "dist_ema21": -8.09,
+      "dist_ema21": -6.23,
       "ema21_sube": false,
-      "dist_sma30": -9.02,
-      "dist_ema150": -4.52,
-      "dist_ema200": -1.98,
+      "dist_sma30": -6.93,
+      "dist_ema150": -1.86,
+      "dist_ema200": 0.79,
       "wt_signal": null,
       "hist_rsi": {
         "nivel": 30,
-        "total_eventos": 61,
+        "total_eventos": 60,
         "resumen": [
           {
             "tramo": "1d",
-            "avg": -0.34,
+            "avg": -0.29,
             "pos": 32,
-            "total": 61,
-            "prob": 52.5
+            "total": 59,
+            "prob": 54.2
           },
           {
             "tramo": "2d",
             "avg": -0.36,
-            "pos": 33,
-            "total": 60,
-            "prob": 55.0
+            "pos": 32,
+            "total": 59,
+            "prob": 54.2
           },
           {
             "tramo": "5d",
-            "avg": -0.35,
-            "pos": 37,
-            "total": 60,
-            "prob": 61.7
+            "avg": -0.36,
+            "pos": 36,
+            "total": 59,
+            "prob": 61.0
           },
           {
             "tramo": "1m",
-            "avg": 1.42,
+            "avg": 1.51,
             "pos": 36,
-            "total": 60,
-            "prob": 60.0
+            "total": 59,
+            "prob": 61.0
           }
         ],
         "ultimos": [
@@ -7520,15 +7445,15 @@
           {
             "dir": "↓",
             "rsi": 29.0,
-            "ret_1d": -2.77,
+            "ret_1d": null,
             "ret_2d": null,
             "ret_5d": null,
             "ret_1m": null
           }
         ]
       },
-      "rsi_pct_hist": 24.8,
-      "marron_pct_hist": -3.1,
+      "rsi_pct_hist": 29.0,
+      "marron_pct_hist": 5.7,
       "rsi_alerta": null,
       "marron_alerta": null,
       "sector": "Energy"
@@ -11918,7 +11843,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 26.7,
-      "media_k_1w": 46.7,
+      "media_k_1w": 46.71,
       "konc_dir_1w": "dn",
       "pct_semana": 0.0,
       "dist_wma10_1w": -4.27,
@@ -12064,8 +11989,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 18.48,
-      "media_k_1w": 41.12,
+      "marron_1w": 18.61,
+      "media_k_1w": 41.38,
       "konc_dir_1w": "dn",
       "pct_semana": -2.94,
       "dist_wma10_1w": -9.34,
@@ -12073,8 +11998,8 @@
       "dist_ema50_1w": -26.18,
       "dist_sma200_1w": -12.24,
       "macd_h": 13.78,
-      "marron": 36.8,
-      "media_k": 47.06,
+      "marron": 36.83,
+      "media_k": 47.11,
       "konc_dir": "dn",
       "dist_ema21": -7.8,
       "ema21_sube": false,
@@ -12100,8 +12025,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 22.18,
-      "media_k_1w": 62.23,
+      "marron_1w": 22.17,
+      "media_k_1w": 62.22,
       "konc_dir_1w": "dn",
       "pct_semana": -3.77,
       "dist_wma10_1w": -7.09,
@@ -13526,7 +13451,7 @@
           {
             "dir": "↑",
             "rsi": 38.3,
-            "ret_1d": -3.64,
+            "ret_1d": -3.65,
             "ret_2d": -0.99,
             "ret_5d": 1.83,
             "ret_1m": 3.56
@@ -14724,7 +14649,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.09
+            "ret_1m": 0.08
           }
         ]
       }
@@ -16288,123 +16213,41 @@
       }
     },
     {
-      "ticker": "BKR",
-      "sector": "Energy",
-      "rsi_1d": 32.0,
-      "pct_dia": -2.24,
-      "hist": {
-        "nivel": 30,
-        "total_eventos": 70,
-        "resumen": [
-          {
-            "tramo": "1d",
-            "avg": -0.06,
-            "pos": 39,
-            "total": 70,
-            "prob": 55.7
-          },
-          {
-            "tramo": "2d",
-            "avg": -0.6,
-            "pos": 40,
-            "total": 70,
-            "prob": 57.1
-          },
-          {
-            "tramo": "5d",
-            "avg": -1.65,
-            "pos": 34,
-            "total": 70,
-            "prob": 48.6
-          },
-          {
-            "tramo": "1m",
-            "avg": -0.57,
-            "pos": 35,
-            "total": 70,
-            "prob": 50.0
-          }
-        ],
-        "ultimos": [
-          {
-            "dir": "↑",
-            "rsi": 33.6,
-            "ret_1d": 5.71,
-            "ret_2d": 5.01,
-            "ret_5d": 6.08,
-            "ret_1m": 13.22
-          },
-          {
-            "dir": "↓",
-            "rsi": 29.7,
-            "ret_1d": -0.11,
-            "ret_2d": -0.81,
-            "ret_5d": 1.85,
-            "ret_1m": -0.58
-          },
-          {
-            "dir": "↑",
-            "rsi": 30.2,
-            "ret_1d": 1.2,
-            "ret_2d": 2.23,
-            "ret_5d": 1.27,
-            "ret_1m": -1.54
-          },
-          {
-            "dir": "↓",
-            "rsi": 27.2,
-            "ret_1d": 3.61,
-            "ret_2d": 4.87,
-            "ret_5d": 6.26,
-            "ret_1m": 3.7
-          },
-          {
-            "dir": "↑",
-            "rsi": 33.1,
-            "ret_1d": 1.21,
-            "ret_2d": 0.27,
-            "ret_5d": 3.77,
-            "ret_1m": 1.09
-          }
-        ]
-      }
-    },
-    {
       "ticker": "CVX",
       "sector": "Energy",
-      "rsi_1d": 24.8,
-      "pct_dia": -2.77,
+      "rsi_1d": 29.0,
+      "pct_dia": -0.8,
       "hist": {
         "nivel": 30,
-        "total_eventos": 61,
+        "total_eventos": 60,
         "resumen": [
           {
             "tramo": "1d",
-            "avg": -0.34,
+            "avg": -0.29,
             "pos": 32,
-            "total": 61,
-            "prob": 52.5
+            "total": 59,
+            "prob": 54.2
           },
           {
             "tramo": "2d",
             "avg": -0.36,
-            "pos": 33,
-            "total": 60,
-            "prob": 55.0
+            "pos": 32,
+            "total": 59,
+            "prob": 54.2
           },
           {
             "tramo": "5d",
-            "avg": -0.35,
-            "pos": 37,
-            "total": 60,
-            "prob": 61.7
+            "avg": -0.36,
+            "pos": 36,
+            "total": 59,
+            "prob": 61.0
           },
           {
             "tramo": "1m",
-            "avg": 1.42,
+            "avg": 1.51,
             "pos": 36,
-            "total": 60,
-            "prob": 60.0
+            "total": 59,
+            "prob": 61.0
           }
         ],
         "ultimos": [
@@ -16443,7 +16286,7 @@
           {
             "dir": "↓",
             "rsi": 29.0,
-            "ret_1d": -2.77,
+            "ret_1d": null,
             "ret_2d": null,
             "ret_5d": null,
             "ret_1m": null
@@ -17903,7 +17746,7 @@
           {
             "dir": "↑",
             "rsi": 38.3,
-            "ret_1d": -3.64,
+            "ret_1d": -3.65,
             "ret_2d": -0.99,
             "ret_5d": 1.83,
             "ret_1m": 3.56
