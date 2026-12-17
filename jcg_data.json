@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16 21:28",
+  "actualizado": "2026-12-16 21:46",
   "sectores_usa": {
     "ETFs": [
       "SPY",
@@ -1439,7 +1439,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.08
+            "ret_1m": 0.09
           },
           {
             "dir": "↓",
@@ -1540,7 +1540,7 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 76.99,
+      "marron_1w": 76.98,
       "media_k_1w": 84.26,
       "konc_dir_1w": "dn",
       "pct_semana": -1.75,
@@ -5725,8 +5725,8 @@
       "dist_ema50_1w": -8.35,
       "dist_sma200_1w": -23.58,
       "macd_h": -52.62,
-      "marron": 0.79,
-      "media_k": 40.99,
+      "marron": 0.78,
+      "media_k": 40.97,
       "konc_dir": "dn",
       "dist_ema21": -5.28,
       "ema21_sube": false,
@@ -12024,8 +12024,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 26.53,
-      "media_k_1w": 46.69,
+      "marron_1w": 26.52,
+      "media_k_1w": 46.68,
       "konc_dir_1w": "dn",
       "pct_semana": 0.38,
       "dist_wma10_1w": -3.97,
@@ -12171,8 +12171,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 18.97,
-      "media_k_1w": 41.17,
+      "marron_1w": 19.11,
+      "media_k_1w": 41.44,
       "konc_dir_1w": "dn",
       "pct_semana": 0.42,
       "dist_wma10_1w": -6.74,
@@ -12180,8 +12180,8 @@
       "dist_ema50_1w": -23.7,
       "dist_sma200_1w": -9.21,
       "macd_h": 12.48,
-      "marron": 37.5,
-      "media_k": 45.1,
+      "marron": 37.37,
+      "media_k": 44.85,
       "konc_dir": "dn",
       "dist_ema21": -4.27,
       "ema21_sube": false,
@@ -12191,7 +12191,7 @@
       "wt_signal": null,
       "hist_rsi": null,
       "rsi_pct_hist": 41.9,
-      "marron_pct_hist": 37.5,
+      "marron_pct_hist": 37.4,
       "rsi_alerta": null,
       "marron_alerta": null,
       "sector": "Brasil"
@@ -12756,8 +12756,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 11.49,
-      "media_k_1w": 35.23,
+      "marron_1w": 11.59,
+      "media_k_1w": 35.45,
       "konc_dir_1w": "dn",
       "pct_semana": -3.83,
       "dist_wma10_1w": -6.5,
@@ -13161,8 +13161,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 2.2,
-      "media_k_1w": 39.53,
+      "marron_1w": 2.22,
+      "media_k_1w": 39.59,
       "konc_dir_1w": "dn",
       "pct_semana": -4.06,
       "dist_wma10_1w": -7.91,
@@ -15496,7 +15496,7 @@
             "ret_1d": -6.53,
             "ret_2d": -4.21,
             "ret_5d": -3.23,
-            "ret_1m": 0.08
+            "ret_1m": 0.09
           },
           {
             "dir": "↓",
