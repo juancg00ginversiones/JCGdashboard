@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17 23:39",
+  "actualizado": "2026-12-18 00:20",
   "sectores_usa": {
     "ETFs": [
       "SPY",
@@ -5183,7 +5183,7 @@
       "dist_sma200_1w": -24.06,
       "macd_h": -54.07,
       "marron": 4.69,
-      "media_k": 37.67,
+      "media_k": 37.69,
       "konc_dir": "dn",
       "dist_ema21": -5.37,
       "ema21_sube": false,
@@ -5249,8 +5249,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 14.86,
-      "media_k_1w": 36.66,
+      "marron_1w": 14.85,
+      "media_k_1w": 36.63,
       "konc_dir_1w": "dn",
       "pct_semana": 3.48,
       "dist_wma10_1w": -2.39,
@@ -5614,7 +5614,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 94.97,
-      "media_k_1w": 55.84,
+      "media_k_1w": 55.8,
       "konc_dir_1w": "up",
       "pct_semana": -1.44,
       "dist_wma10_1w": 1.38,
@@ -6007,7 +6007,7 @@
       "pct_dia": 0.53,
       "rsi_1d": 49.0,
       "rsi_cruza_alza": false,
-      "rsi_1h": 52.0,
+      "rsi_1h": 47.9,
       "rsi_1w": 62.5,
       "rsi_pct_1w": null,
       "marron_pct_1w": null,
@@ -10462,7 +10462,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 66.51,
-      "media_k_1w": 86.2,
+      "media_k_1w": 86.19,
       "konc_dir_1w": "dn",
       "pct_semana": 0.26,
       "dist_wma10_1w": -2.53,
@@ -11172,8 +11172,8 @@
       "dist_ema50_1w": -21.22,
       "dist_sma200_1w": -6.19,
       "macd_h": 28.84,
-      "marron": 45.58,
-      "media_k": 44.94,
+      "marron": 45.64,
+      "media_k": 45.07,
       "konc_dir": "up",
       "dist_ema21": -0.97,
       "ema21_sube": false,
@@ -11203,8 +11203,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 23.17,
-      "media_k_1w": 62.76,
+      "marron_1w": 22.68,
+      "media_k_1w": 62.27,
       "konc_dir_1w": "dn",
       "pct_semana": -0.47,
       "dist_wma10_1w": -4.46,
@@ -12214,7 +12214,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 4.15,
-      "media_k_1w": 54.17,
+      "media_k_1w": 54.18,
       "konc_dir_1w": "dn",
       "pct_semana": -2.24,
       "dist_wma10_1w": -6.53,
@@ -12395,8 +12395,8 @@
     },
     "SHEL": {
       "ticker": "SHEL",
-      "pct_dia": -0.55,
-      "rsi_1d": 29.7,
+      "pct_dia": 3.31,
+      "rsi_1d": 40.3,
       "rsi_cruza_alza": false,
       "rsi_1h": 56.3,
       "rsi_1w": 48.8,
@@ -12404,102 +12404,27 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 52.32,
-      "media_k_1w": 82.9,
+      "marron_1w": 52.12,
+      "media_k_1w": 82.88,
       "konc_dir_1w": "dn",
       "pct_semana": -0.22,
       "dist_wma10_1w": -4.2,
       "dist_ema30_1w": -0.2,
       "dist_ema50_1w": 4.68,
       "dist_sma200_1w": 36.15,
-      "macd_h": -38.24,
-      "marron": 12.0,
-      "media_k": 43.97,
+      "macd_h": -32.52,
+      "marron": 27.47,
+      "media_k": 42.47,
       "konc_dir": "dn",
-      "dist_ema21": -6.52,
+      "dist_ema21": -3.12,
       "ema21_sube": false,
-      "dist_sma30": -7.15,
-      "dist_ema150": -3.16,
-      "dist_ema200": -0.61,
+      "dist_sma30": -3.78,
+      "dist_ema150": 0.05,
+      "dist_ema200": 2.66,
       "wt_signal": null,
-      "hist_rsi": {
-        "nivel": 30,
-        "total_eventos": 53,
-        "resumen": [
-          {
-            "tramo": "1d",
-            "avg": 0.24,
-            "pos": 28,
-            "total": 52,
-            "prob": 53.8
-          },
-          {
-            "tramo": "2d",
-            "avg": 0.08,
-            "pos": 28,
-            "total": 52,
-            "prob": 53.8
-          },
-          {
-            "tramo": "5d",
-            "avg": 0.31,
-            "pos": 31,
-            "total": 52,
-            "prob": 59.6
-          },
-          {
-            "tramo": "1m",
-            "avg": 2.53,
-            "pos": 30,
-            "total": 52,
-            "prob": 57.7
-          }
-        ],
-        "ultimos": [
-          {
-            "dir": "↓",
-            "rsi": 27.8,
-            "ret_1d": -0.48,
-            "ret_2d": -1.51,
-            "ret_5d": -1.45,
-            "ret_1m": 13.75
-          },
-          {
-            "dir": "↑",
-            "rsi": 31.3,
-            "ret_1d": -1.25,
-            "ret_2d": 0.62,
-            "ret_5d": 6.06,
-            "ret_1m": 16.73
-          },
-          {
-            "dir": "↓",
-            "rsi": 28.9,
-            "ret_1d": 1.89,
-            "ret_2d": 2.05,
-            "ret_5d": 6.31,
-            "ret_1m": 20.13
-          },
-          {
-            "dir": "↑",
-            "rsi": 36.7,
-            "ret_1d": 0.15,
-            "ret_2d": 5.09,
-            "ret_5d": 5.4,
-            "ret_1m": 16.74
-          },
-          {
-            "dir": "↓",
-            "rsi": 29.7,
-            "ret_1d": null,
-            "ret_2d": null,
-            "ret_5d": null,
-            "ret_1m": null
-          }
-        ]
-      },
-      "rsi_pct_hist": 29.7,
-      "marron_pct_hist": 12.0,
+      "hist_rsi": null,
+      "rsi_pct_hist": 40.3,
+      "marron_pct_hist": 27.5,
       "rsi_alerta": null,
       "marron_alerta": null,
       "sector": "Europa"
@@ -12551,8 +12476,8 @@
       "marron_pct_1w": null,
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
-      "marron_1w": 18.18,
-      "media_k_1w": 46.98,
+      "marron_1w": 18.17,
+      "media_k_1w": 46.97,
       "konc_dir_1w": "dn",
       "pct_semana": -0.37,
       "dist_wma10_1w": -1.75,
@@ -16112,88 +16037,6 @@
           {
             "dir": "↑",
             "rsi": 32.0,
-            "ret_1d": null,
-            "ret_2d": null,
-            "ret_5d": null,
-            "ret_1m": null
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "SHEL",
-      "sector": "Europa",
-      "rsi_1d": 29.7,
-      "pct_dia": -0.55,
-      "hist": {
-        "nivel": 30,
-        "total_eventos": 53,
-        "resumen": [
-          {
-            "tramo": "1d",
-            "avg": 0.24,
-            "pos": 28,
-            "total": 52,
-            "prob": 53.8
-          },
-          {
-            "tramo": "2d",
-            "avg": 0.08,
-            "pos": 28,
-            "total": 52,
-            "prob": 53.8
-          },
-          {
-            "tramo": "5d",
-            "avg": 0.31,
-            "pos": 31,
-            "total": 52,
-            "prob": 59.6
-          },
-          {
-            "tramo": "1m",
-            "avg": 2.53,
-            "pos": 30,
-            "total": 52,
-            "prob": 57.7
-          }
-        ],
-        "ultimos": [
-          {
-            "dir": "↓",
-            "rsi": 27.8,
-            "ret_1d": -0.48,
-            "ret_2d": -1.51,
-            "ret_5d": -1.45,
-            "ret_1m": 13.75
-          },
-          {
-            "dir": "↑",
-            "rsi": 31.3,
-            "ret_1d": -1.25,
-            "ret_2d": 0.62,
-            "ret_5d": 6.06,
-            "ret_1m": 16.73
-          },
-          {
-            "dir": "↓",
-            "rsi": 28.9,
-            "ret_1d": 1.89,
-            "ret_2d": 2.05,
-            "ret_5d": 6.31,
-            "ret_1m": 20.13
-          },
-          {
-            "dir": "↑",
-            "rsi": 36.7,
-            "ret_1d": 0.15,
-            "ret_2d": 5.09,
-            "ret_5d": 5.4,
-            "ret_1m": 16.74
-          },
-          {
-            "dir": "↓",
-            "rsi": 29.7,
             "ret_1d": null,
             "ret_2d": null,
             "ret_5d": null,
