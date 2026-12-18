@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18 19:56",
+  "actualizado": "2026-12-18 20:21",
   "sectores_usa": {
     "ETFs": [
       "SPY",
@@ -10557,7 +10557,7 @@
       "rsi_alerta_1w": null,
       "marron_alerta_1w": null,
       "marron_1w": 25.84,
-      "media_k_1w": 46.63,
+      "media_k_1w": 46.62,
       "konc_dir_1w": "dn",
       "pct_semana": -0.38,
       "dist_wma10_1w": -4.57,
@@ -10716,8 +10716,8 @@
       "dist_ema50_1w": -21.22,
       "dist_sma200_1w": -6.19,
       "macd_h": 39.77,
-      "marron": 48.34,
-      "media_k": 45.26,
+      "marron": 48.42,
+      "media_k": 45.42,
       "konc_dir": "up",
       "dist_ema21": -0.88,
       "ema21_sube": false,
@@ -10731,7 +10731,7 @@
       },
       "hist_rsi": null,
       "rsi_pct_hist": 46.1,
-      "marron_pct_hist": 48.3,
+      "marron_pct_hist": 48.4,
       "rsi_alerta": null,
       "marron_alerta": null,
       "sector": "Brasil"
